@@ -1,0 +1,8 @@
+DISKFILE
+*.o
+*.out
+*.log
+*.swp
+*.dSYM/
+__pycache__/
+benchmark/test_cases
